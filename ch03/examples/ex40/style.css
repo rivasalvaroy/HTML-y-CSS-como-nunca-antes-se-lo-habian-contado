@@ -1,0 +1,19 @@
+div {
+  padding: 10px;
+  border: 1px solid;
+  width: 50%;
+}
+
+p {
+  text-align: center;
+}
+
+img {
+  width: 100%;
+  height: auto;
+  opacity: 0.5;
+}
+
+img:hover {
+  opacity: 1;
+}

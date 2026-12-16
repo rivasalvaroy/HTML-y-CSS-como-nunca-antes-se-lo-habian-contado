@@ -1,0 +1,20 @@
+h1 {
+  color: blue;
+  text-align: center;
+}
+
+#solid {
+  border-style: solid;
+}
+
+#double {
+  border-style: double;
+}
+
+#dotted {
+  border-style: dotted;
+}
+
+#dashed {
+  border-style: dashed;
+}

@@ -1,0 +1,35 @@
+#cursiva {
+  font-style: italic;
+}
+
+#negrita {
+  font-weight: bold;
+}
+
+#subrayado {
+  text-decoration: underline;
+}
+
+#tachado {
+  text-decoration: line-through;
+}
+
+#superindice {
+  vertical-align: super;
+  font-size: small;
+}
+
+#subindice {
+  vertical-align: sub;
+  font-size: small;
+}
+
+#marcado {
+  background-color: yellow;
+}
+
+#pequeño {
+  font-size: small;
+  line-height: 150%;
+  letter-spacing: 0.012em;
+}

@@ -1,0 +1,12 @@
+body {
+  background-image: url("./images/fontana_di_trevi.jpg");
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size: cover;
+  /* background-color: gray; */
+}
+
+p {
+  color: white;
+  font-size: 40px;
+}
