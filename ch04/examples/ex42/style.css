@@ -1,0 +1,22 @@
+body {
+  display: flex;
+  flex-direction: row;
+}
+
+div {
+  display: inline;
+  box-sizing: border-box;
+  padding: 10px;
+  margin: 10px;
+  border: solid;
+  text-align: center;
+}
+
+#izquierda,
+#derecha {
+  width: 20%;
+}
+
+#centro {
+  width: calc(60% - 40px);
+}

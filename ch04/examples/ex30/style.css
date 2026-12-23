@@ -1,0 +1,12 @@
+img {
+  width: 50%;
+  opacity: 0.5;
+}
+
+div {
+  position: absolute;
+  top: 0px;
+  left: 0px;
+  padding-left: 25px;
+  width: 40%;
+}

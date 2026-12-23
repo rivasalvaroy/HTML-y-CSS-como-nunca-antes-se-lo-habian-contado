@@ -1,0 +1,20 @@
+.contenedor {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-content: center;
+  /* align-content: flex-start; */
+  /* align-content: flex-end; */
+  background-color: gray;
+  width: 200px;
+  height: 300px;
+}
+
+.contenido {
+  background-color: white;
+  width: 50px;
+  margin: 10px;
+  text-align: center;
+  font-size: 25px;
+  line-height: 50px;
+}

@@ -1,0 +1,19 @@
+.contenedor {
+  display: flex;
+  flex-direction: row;
+  /* flex-direction: row-reverse; */
+  /* flex-direction: column; */
+  /* flex-direction: column-reverse; */
+  flex-wrap: wrap;
+  background-color: lightslategray;
+  width: fit-content;
+}
+
+.contenido {
+  background-color: white;
+  width: 50px;
+  margin: 10px;
+  text-align: center;
+  font-size: 25px;
+  line-height: 50px;
+}

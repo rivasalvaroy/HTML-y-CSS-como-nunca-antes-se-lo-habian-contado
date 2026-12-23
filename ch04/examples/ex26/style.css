@@ -1,0 +1,17 @@
+.cuadrado {
+  width: 100px;
+  height: 100px;
+}
+
+.azul {
+  background-color: blue;
+}
+
+.amarillo {
+  background-color: yellow;
+}
+
+.diagonal {
+  position: relative;
+  left: 100px;
+}

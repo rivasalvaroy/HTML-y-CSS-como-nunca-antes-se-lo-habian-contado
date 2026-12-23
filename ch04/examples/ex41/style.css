@@ -1,0 +1,56 @@
+body {
+  margin: 0px;
+}
+
+div {
+  position: absolute;
+  font-size: 25px;
+  background-color: blue;
+  color: white;
+  width: 50px;
+  line-height: 50px;
+  text-align: center;
+}
+
+#ne {
+  top: 0px;
+  right: 0px;
+}
+
+#sw {
+  bottom: 0px;
+}
+
+#se {
+  bottom: 0px;
+  right: 0px;
+}
+
+#n {
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+#s {
+  bottom: 0px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+#e {
+  right: 0px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+#w {
+  left: 0px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+#c {
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+}

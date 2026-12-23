@@ -1,0 +1,16 @@
+div {
+  box-sizing: border-box;
+  padding: 10px;
+  margin: 10px;
+  text-align: center;
+  border: solid;
+}
+
+#arriba,
+#abajo {
+  height: 20vh;
+}
+
+#centro {
+  height: calc(60vh - 40px);
+}

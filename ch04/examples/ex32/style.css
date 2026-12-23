@@ -1,0 +1,27 @@
+div {
+  width: 200px;
+  height: 150px;
+  border: solid 1px;
+  position: absolute;
+}
+
+#blanco {
+  background-color: whitesmoke;
+  top: 0px;
+  left: 0px;
+  z-index: 2;
+}
+
+#azul-claro {
+  background-color: lightblue;
+  top: 50px;
+  left: 50px;
+  z-index: 1;
+}
+
+#azul-oscuro {
+  background-color: blue;
+  top: 100px;
+  left: 100px;
+  z-index: 0;
+}
